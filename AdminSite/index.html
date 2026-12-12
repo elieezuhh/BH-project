@@ -4,63 +4,36 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Owner &amp; Admin Dashboard | Sampaguita Boardinghouse</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Lora:ital,wght@0,500;0,600;0,700;1,400&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="style.css" />
 </head>
 <body>
 
-  <!-- Mobile Top Header -->
+  <!--Top Header -->
   <header class="mobile-header">
     <div class="brand">
-      <svg class="brand-logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-        <circle cx="20" cy="20" r="19" fill="#EBF3EC" stroke="#2D5A3C" stroke-width="1.5"/>
-        <path d="M20 7C21.8 11.2 21.8 14.8 20 18.5C18.2 14.8 18.2 11.2 20 7Z" fill="#2D5A3C"/>
-        <path d="M20 33C21.8 28.8 21.8 25.2 20 21.5C18.2 25.2 18.2 28.8 20 33Z" fill="#2D5A3C"/>
-        <path d="M7 20C11.2 18.2 14.8 18.2 18.5 20C14.8 21.8 11.2 21.8 7 20Z" fill="#2D5A3C"/>
-        <path d="M33 20C28.8 18.2 25.2 18.2 21.5 20C25.2 21.8 28.8 21.8 33 20Z" fill="#2D5A3C"/>
-        <path d="M10.8 10.8C14.3 12.2 16.8 14.7 18.5 18.5C14.7 16.8 12.2 14.3 10.8 10.8Z" fill="#4A7C59"/>
-        <path d="M29.2 29.2C25.7 27.8 23.2 25.3 21.5 21.5C25.3 23.2 27.8 25.7 29.2 29.2Z" fill="#4A7C59"/>
-        <path d="M29.2 10.8C27.8 14.3 25.3 16.8 21.5 18.5C23.2 14.7 25.7 12.2 29.2 10.8Z" fill="#4A7C59"/>
-        <path d="M10.8 29.2C12.2 25.7 14.7 23.2 18.5 21.5C16.8 25.3 14.3 27.8 10.8 29.2Z" fill="#4A7C59"/>
-        <circle cx="20" cy="20" r="2.8" fill="#C26D4A"/>
-      </svg>
+      <img class="brand-logo" src="bhlogo.png">
       <div class="brand-text">
-        <span class="brand-title">Sampaguita</span>
-        <span class="brand-subtitle">Owner Portal</span>
+        <span class="brand-title">Owner's Dashboard</span>
       </div>
     </div>
     <button class="btn btn-outline btn-sm" id="mobileSidebarToggle" aria-label="Toggle Menu">☰ Menu</button>
   </header>
-
   <div class="app-shell">
-    <!-- Sidebar -->
+    <!--Sidebar -->
     <aside class="sidebar" id="sidebar">
       <div class="sidebar-header">
         <a href="#overview" class="brand" data-nav="overview">
-          <svg class="brand-logo" viewBox="0 0 40 40" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-            <circle cx="20" cy="20" r="19" fill="#EBF3EC" stroke="#2D5A3C" stroke-width="1.5"/>
-            <path d="M20 7C21.8 11.2 21.8 14.8 20 18.5C18.2 14.8 18.2 11.2 20 7Z" fill="#2D5A3C"/>
-            <path d="M20 33C21.8 28.8 21.8 25.2 20 21.5C18.2 25.2 18.2 28.8 20 33Z" fill="#2D5A3C"/>
-            <path d="M7 20C11.2 18.2 14.8 18.2 18.5 20C14.8 21.8 11.2 21.8 7 20Z" fill="#2D5A3C"/>
-            <path d="M33 20C28.8 18.2 25.2 18.2 21.5 20C25.2 21.8 28.8 21.8 33 20Z" fill="#2D5A3C"/>
-            <path d="M10.8 10.8C14.3 12.2 16.8 14.7 18.5 18.5C14.7 16.8 12.2 14.3 10.8 10.8Z" fill="#4A7C59"/>
-            <path d="M29.2 29.2C25.7 27.8 23.2 25.3 21.5 21.5C25.3 23.2 27.8 25.7 29.2 29.2Z" fill="#4A7C59"/>
-            <path d="M29.2 10.8C27.8 14.3 25.3 16.8 21.5 18.5C23.2 14.7 25.7 12.2 29.2 10.8Z" fill="#4A7C59"/>
-            <path d="M10.8 29.2C12.2 25.7 14.7 23.2 18.5 21.5C16.8 25.3 14.3 27.8 10.8 29.2Z" fill="#4A7C59"/>
-            <circle cx="20" cy="20" r="2.8" fill="#C26D4A"/>
-          </svg>
+          <img class="brand-logo" src="bhlogo.png">
           <div class="brand-text">
             <span class="brand-title">Sampaguita</span>
             <span class="brand-subtitle">Admin Dashboard</span>
           </div>
         </a>
       </div>
-
       <nav class="sidebar-nav" aria-label="Dashboard sections">
         <button class="nav-item active" data-section="overview">
-          <span>📊 Overview &amp; Metrics</span>
+          <span><img src="overview.png" width="20" height="20"/> Overview &amp; Metrics</span>
         </button>
         <button class="nav-item" data-section="rooms">
           <span>🛏️ Rooms &amp; Bedspaces</span>
@@ -77,7 +50,6 @@
           <span>🌸 Rules &amp; Ate Rosa Log</span>
         </button>
       </nav>
-
       <div class="sidebar-footer">
         <div class="caretaker-status">
           <div class="caretaker-row">
@@ -89,10 +61,9 @@
         <button class="btn btn-outline btn-sm btn-block" id="resetDemoBtn" title="Restore sample data">Reset Demo Data</button>
       </div>
     </aside>
-
-    <!-- Main Workspace -->
+    <!-- Main -->
     <main class="main-content">
-      <!-- Top Bar -->
+      <!--Top Bar-->
       <div class="topbar">
         <div class="topbar-title">
           <span class="eyebrow">Visayan Village • Tagum City 8100</span>
@@ -105,7 +76,7 @@
         </div>
       </div>
 
-      <!-- 1. OVERVIEW SECTION -->
+      <!--OVERVIEW SECTION -->
       <section class="panel-section active" id="section-overview">
         <div class="kpi-grid" id="kpiGrid"></div>
 
@@ -158,7 +129,7 @@
         </div>
       </section>
 
-      <!-- 2. ROOM & BEDSPACE INVENTORY MANAGER -->
+      <!--ROOM & BEDSPACE INVENTORY MANAGER -->
       <section class="panel-section" id="section-rooms">
         <div class="section-toolbar">
           <div class="filter-tabs" id="roomFilterTabs">
@@ -173,7 +144,7 @@
         <div class="rooms-admin-grid" id="roomsAdminGrid"></div>
       </section>
 
-      <!-- 3. INQUIRIES & VIEWING BOOKINGS QUEUE -->
+      <!--INQUIRIES & VIEWING BOOKINGS QUEUE -->
       <section class="panel-section" id="section-inquiries">
         <div class="section-toolbar">
           <div class="filter-tabs" id="inquiryFilterTabs">
@@ -208,7 +179,7 @@
         </div>
       </section>
 
-      <!-- 4. MONTHLY BILLING & SUB-METER TRACKER -->
+      <!--MONTHLY BILLING & SUB-METER TRACKER -->
       <section class="panel-section" id="section-billing">
         <div class="section-toolbar">
           <div class="filter-tabs" id="billingFilterTabs">
@@ -247,10 +218,10 @@
         </div>
       </section>
 
-      <!-- 5. HOUSE RULES & CARETAKER NOTES -->
+      <!--HOUSE RULES & CARETAKER NOTES -->
       <section class="panel-section" id="section-rules">
         <div class="rules-admin-grid">
-          <!-- Ate Rosa Maintenance & Logbook -->
+          <!--Ate Rosa Maintenance & Logbook -->
           <div class="card">
             <div class="card-header">
               <div>
@@ -262,7 +233,7 @@
             <div class="card-body" id="maintenanceList"></div>
           </div>
 
-          <!-- House Rules & Policy Editor -->
+          <!--House Rules & Policy Editor -->
           <div class="card">
             <div class="card-header">
               <div>
